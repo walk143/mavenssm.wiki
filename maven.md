@@ -1,0 +1,13 @@
+1. ojdbc8依赖
+
+   下载：
+
+   > https://www.oracle.com/database/technologies/appdev/jdbc-ucp-19c-downloads.html
+
+   安装:
+
+   > idea中执行：`install:install-file -DgroupId=ojdbc -DartifactId=ojdbc -Dversion=8 -Dpackaging=jar -Dfile="F:\Package\Code\ojdbc8.jar"`
+
+   注：
+
+   > ojdbc10版本过高，所以使用8
